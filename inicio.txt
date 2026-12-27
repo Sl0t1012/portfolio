@@ -1,0 +1,5 @@
+cd C:\Users\gnzav\inventory-manager\backend
+npm.cmd run dev
+
+cd C:\Users\gnzav\inventory-manager\frontend
+npm.cmd run dev

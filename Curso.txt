@@ -1,0 +1,35 @@
+https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials-espaol-latam/RX7XZB6CTM
+
+kay $tory0012
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiZW1haWwiOiJ1c3VhcmlvLnBydWViYTJAZ21haWwuY29tIiwicm9sZSI6IlVTRVIiLCJpYXQiOjE3OTc0MzE2NTYsImV4cCI6MTc5NzQ2MDQ1Nn0.aEj-YwfnDxp-2Qk7H7qkfOmnqRszAVRcDT3vCSB7NzU
+
+node -e "require('bcrypt').hash('Story001', 10).then(console.log)"
+
+token admin
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBpbnZlbnRvcnkuY29tIiwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzk3NDM0MjQwLCJleHAiOjE3OTc0NjMwNDB9.6YWpkTeWGPKXJ2CwgN0FbBzUB7IAfC_M3pVeo1TZ35U
+
+token user
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiZW1haWwiOiJ1c3VhcmlvLnBydWViYTNAZ21haWwuY29tIiwicm9sZSI6IlVTRVIiLCJpYXQiOjE3OTc0MzgxMzYsImV4cCI6MTc5NzQ2NjkzNn0.gEwwPv8qEowni61wvtx0h_-kYOEVAaDR5ysm2156biw",
+
+
+Tarea	Prioridad
+Correcciones de movimientos de stock	Alta
+Stock mínimo y alertas	Alta
+Dashboard y estadísticas	Alta
+Reportes de inventario	Media
+Revisión de seguridad y pruebas generales
+
+"name": "Administrador Temporal",
+    "email": "admin.temporal@gmail.com",
+    "password": "PruebaAdmin2026!"
+
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwiZW1haWwiOiJhZG1pbi50ZW1wb3JhbEBnbWFpbC5jb20iLCJyb2xlIjoiQURNSU4iLCJpYXQiOjE3OTc0NTY2MDIsImV4cCI6MTc5NzQ4NTQwMn0.SkPkCZ-eQ2IOaXbsQp7kx38fVrvPdOwSYWQPDD3MjLU",
+
+
+$2b$10$l/lSGN7SvXJq1mafsY.S5.ENSQDMEZLKzJpI0p3iHlLU2udqSPS7O
+
+"email": "admin@inventory.com",
+    "password": "story001"
+nuevo token 
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZG1pbkBpbnZlbnRvcnkuY29tIiwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzk3NDcxOTE5LCJleHAiOjE3OTc1MDA3MTl9.7w-eLOKqnZPmlnuTJJ3D6jO6i-quReIDVvh9Y5Ol6Ig
